@@ -1,6 +1,6 @@
 [package]
 name = "atlas-092-drum-mapper"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "MIDI drum map converter for major drum libraries"
